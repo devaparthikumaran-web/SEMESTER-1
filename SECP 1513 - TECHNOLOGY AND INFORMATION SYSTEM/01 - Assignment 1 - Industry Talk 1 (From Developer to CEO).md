@@ -7,6 +7,8 @@
 * **Time:** 2.00 – 4.00 pm
 
 ![Industry Talk 1 Poster](industry-talk-1-poster.jpg)
+
+
 📄 **[View Full Assignment PDF](industry-talk-1-report.pdf)**
 
 ---

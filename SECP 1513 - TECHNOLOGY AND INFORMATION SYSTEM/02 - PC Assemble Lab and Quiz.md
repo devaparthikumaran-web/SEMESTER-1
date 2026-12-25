@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="278" height="220" alt="UTM_logo" src="https://github.com/user-attachments/assets/290b4cf1-7990-4ff4-b6d0-d20ff037d64b" />
+<img width="278" height="220" alt="UTM_LOGO (2)" src="https://github.com/user-attachments/assets/588f79bc-5ff4-4a38-9de9-f43bd3b44a90" />
 
 # PC ASSEMBLE LAB AND QUIZ
 ---

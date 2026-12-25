@@ -1,2 +1,6 @@
-# SEMESTER-1
-This repository is about my course, SECP1513 Technology and Information System. Here, I store all my assignments I did in this course.
+# BACHELOR OF COMPUTER SCIENCE (COMPUTER NETWORKS AND SECURITY) WITH HONOURS
+---
+<div align="center">
+  <h3>SEMESTER 1</h3>
+  <h3>2026/2027</h3>
+</div>

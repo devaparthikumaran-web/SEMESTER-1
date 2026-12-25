@@ -31,6 +31,3 @@ Understanding the difference between the user and the buyer stood out to me the 
 ### References
 * Ishak, M. H. I. (2026). *From Developer to CEO: The Perfect Blend of Technology and Business.* TIS Webinar Industry Talk 1 Slides, Faculty of Computing, UTM.
 * AR Mechatronics PLT. (2026). *Our People, Commercial Products & Corporate Milestones.* https://ar-mechatronics.com/upd/team/
-```[cite: 17]
-
-Idha **Enter file contents here** box-la copy-paste pannitu, **Preview** click panni check pannunga — neat-ah irundha green **`Commit changes...`** click panni save pannidunga! Next, `02 - PC Assemble Lab and Quiz.md` ready pannanum na sollunga.

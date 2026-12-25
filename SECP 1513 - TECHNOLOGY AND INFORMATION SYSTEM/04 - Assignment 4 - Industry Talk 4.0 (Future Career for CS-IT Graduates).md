@@ -30,7 +30,7 @@
 ### Page 2
 <img width="1414" height="2000" alt="Newsletter Page 3" src="https://github.com/user-attachments/assets/44154c0b-2396-4bd9-868a-0fd1d1fb2a71" />
 
-📄 **[View Full Newsletter & Assignment Guidelines (PDF)](Assignment%204%20Newsletter%20TIS%20Section%2002_2.pdf)**
+📄 **[View Full Newsletter & Assignment Guidelines (PDF)](Assignment%204%20Newsletter%20TIS%20Section%2002.pdf)**
 
 
 
